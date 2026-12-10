@@ -1,15 +1,165 @@
 <!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Bootstrap with Vite</title>
-        <script type="module" src="./js/main.js"></script>
-    </head>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#b53b32">
+    <meta name="description" content="探索東京的美食、景點與風俗文化，一份為旅人準備的城市指南。">
+    <title>東京日和｜Tokyo Stories</title>
+    <script type="module" src="./js/main.js"></script>
+</head>
 <body>
-<div class="container py-4 px-3 mx-auto">
-    <h1>Hello, Bootstrap and Vite!</h1>
-    <button class="btn btn-primary">Primary button</button>
-</div>
+    <header class="site-header" id="top">
+        <nav class="nav-wrap container" aria-label="主要導覽">
+            <a class="brand" href="#top" aria-label="東京日和首頁">
+                <span class="brand-mark">東</span>
+                <span>東京日和</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="開啟選單">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="main-nav">
+                <a class="active" href="#food">美食</a>
+                <a href="#spots">景點</a>
+                <a href="#culture">文化</a>
+                <a href="#plan">行程</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">TOKYO GUIDE · 2026</p>
+                <h1>遇見東京，<br><em>細品每一刻。</em></h1>
+                <p class="hero-intro">在喧鬧與寧靜交會的街道間，尋找最道地的味道、最迷人的風景，以及那份只屬於東京的日常。</p>
+                <a class="primary-btn" href="#food">開始探索 <span>↗</span></a>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-frame">
+                    <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1400&q=85" alt="東京夜晚霓虹街道">
+                </div>
+                <div class="weather-card">
+                    <span class="weather-icon">◒</span>
+                    <div><strong>18°C</strong><small>今日東京・微風</small></div>
+                </div>
+                <p class="vertical-text">東京 · 35.6762°N</p>
+            </div>
+        </section>
+
+        <section class="marquee" aria-label="東京特色">
+            <div class="marquee-track">
+                <span>FOOD &amp; FLAVOUR</span><b>●</b><span>HISTORY &amp; SHRINES</span><b>●</b><span>NEON &amp; NIGHT</span><b>●</b><span>EVERYDAY CULTURE</span><b>●</b>
+                <span>FOOD &amp; FLAVOUR</span><b>●</b><span>HISTORY &amp; SHRINES</span><b>●</b>
+            </div>
+        </section>
+
+        <section class="section food-section" id="food">
+            <div class="container">
+                <header class="section-heading">
+                    <div><p class="kicker">01 / TASTE</p><h2>東京味蕾地圖</h2></div>
+                    <p>從路邊攤的香氣，到米其林的精緻，一口一口品味這座城市。</p>
+                </header>
+
+                <div class="food-grid">
+                    <article class="food-card featured">
+                        <a href="#" aria-label="壽司料理介紹">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=85" alt="新鮮壽司"></div>
+                            <div class="card-info"><span>01</span><div><p>傳統工藝</p><h3>江戶前壽司</h3></div><i>↗</i></div>
+                        </a>
+                    </article>
+                    <article class="food-card">
+                        <a href="#" aria-label="拉麵料理介紹">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=85" alt="一碗日式拉麵"></div>
+                            <div class="card-info"><span>02</span><div><p>街頭人氣</p><h3>東京拉麵</h3></div><i>↗</i></div>
+                        </a>
+                    </article>
+                    <article class="food-card">
+                        <a href="#" aria-label="居酒屋美食介紹">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=800&q=85" alt="居酒屋料理"></div>
+                            <div class="card-info"><span>03</span><div><p>下班時光</p><h3>居酒屋文化</h3></div><i>↗</i></div>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="taste-note"><span>必試三味</span><p>築地的鮪魚丼・深夜的醬油拉麵・銀座的季節懷石料理</p></div>
+            </div>
+        </section>
+
+        <section class="section spots-section" id="spots">
+            <div class="container">
+                <header class="section-heading light">
+                    <div><p class="kicker">02 / PLACES</p><h2>不可錯過的東京</h2></div>
+                    <p>在新舊交替之間，留下屬於自己的城市記憶。</p>
+                </header>
+
+                <div class="spot-list">
+                    <article class="spot-row">
+                        <div class="spot-number">01</div>
+                        <div class="spot-name"><p>SHIBUYA</p><h3>澀谷</h3></div>
+                        <p class="spot-desc">世界最熱鬧的十字路口，映照著東京奔放的年輕心跳。</p>
+                        <div class="spot-image"><img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=700&q=85" alt="澀谷十字路口"></div>
+                    </article>
+                    <article class="spot-row">
+                        <div class="spot-number">02</div>
+                        <div class="spot-name"><p>ASAKUSA</p><h3>淺草</h3></div>
+                        <p class="spot-desc">穿越雷門的紅色鳥居，走進江戶時代的市井風情。</p>
+                        <div class="spot-image"><img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=700&q=85" alt="淺草寺"></div>
+                    </article>
+                    <article class="spot-row">
+                        <div class="spot-number">03</div>
+                        <div class="spot-name"><p>SHINJUKU</p><h3>新宿</h3></div>
+                        <p class="spot-desc">摩天大樓與繁華巷弄並存，夜幕下的城市格外迷人。</p>
+                        <div class="spot-image"><img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=700&q=85" alt="新宿夜景"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section culture-section" id="culture">
+            <div class="container">
+                <header class="section-heading">
+                    <div><p class="kicker">03 / CULTURE</p><h2>東京的日常禮儀</h2></div>
+                    <p>理解細節，讓旅程多一份體貼與溫度。</p>
+                </header>
+
+                <div class="culture-layout">
+                    <div class="culture-image">
+                        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85" alt="東京傳統文化與櫻花">
+                        <span>一期一會</span>
+                    </div>
+                    <div class="culture-cards">
+                        <article><span class="culture-num">01</span><div><h3>安靜乘車</h3><p>電車上保持安靜，通話請使用指定區域或移到車廂外。</p></div></article>
+                        <article><span class="culture-num">02</span><div><h3>清潔整頓</h3><p>垃圾隨身帶走並分類；許多公共場所不設大型垃圾桶。</p></div></article>
+                        <article><span class="culture-num">03</span><div><h3>神社參拜</h3><p>先淨手再參拜，適度鞠躬，切勿在社殿中央拍攝與打擾。</p></div></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-section" id="plan">
+            <div class="container plan-inner">
+                <p class="kicker">A PERFECT DAY</p>
+                <h2>一天，一座無限的城市。</h2>
+                <div class="day-tabs" role="tablist" aria-label="建議行程">
+                    <button class="day-tab active" type="button" role="tab" aria-selected="true" data-plan="morning">朝・早晨</button>
+                    <button class="day-tab" type="button" role="tab" aria-selected="false" data-plan="afternoon">昼・午後</button>
+                    <button class="day-tab" type="button" role="tab" aria-selected="false" data-plan="night">夜・夜晚</button>
+                </div>
+                <div class="plan-copy" aria-live="polite">
+                    <span id="plan-time">08:30 — ASAKUSA</span>
+                    <p id="plan-text">在淺草寺清晨的人潮散去前漫步，買一份剛出爐的人形燒，感受寺町的寧靜。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="#top"><span class="brand-mark">東</span><span>東京日和</span></a>
+            <p>為熱愛旅行的人，設計的東京小誌。</p>
+            <a class="back-top" href="#top">回到頂端 ↑</a>
+        </div>
+    </footer>
 </body>
 </html>
